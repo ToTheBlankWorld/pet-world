@@ -1,0 +1,170 @@
+# Dependencies
+node_modules/
+yarn.lock
+package-lock.json
+*.pnp
+.pnp.js
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Firebase/Supabase credentials (if using local config)
+google-services.json
+GoogleService-Info.plist
+serviceAccountKey.json
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Expo specific
+.expo/
+.expo-shared/
+dist/
+expo-app.json
+local.properties
+
+# React Native / Android
+android/app/debug/
+android/app/release/
+*.apk
+*.aab
+.gradle/
+build/
+*.keystore
+key.properties
+
+# iOS
+ios/Pods/
+ios/Podfile.lock
+*.xcworkspace
+*.xcodeproj/xcuserdata/
+DerivedData/
+*.ipa
+*.dSYM/
+*.dSYM.zip
+
+# Xcode
+xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Testing
+coverage/
+.nyc_output/
+junit.xml
+
+# Build outputs
+build/
+dist/
+out/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+
+# Cache
+.eslintcache
+.cache/
+.parcel-cache
+.next
+out
+
+# Misc
+.env.backup
+.env.*.backup
+.venv
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/settings.json
+.vscode/extensions.json
+.vscode/*.code-snippets
+
+# IntelliJ
+*.iml
+*.iws
+*.ipr
+*.ido
+
+# Jetbrains
+.idea/
+*.jks
+*.keystore
+
+# Mac
+.AppleDouble
+.LSOverride
+
+# Windows
+desktop.ini
+$RECYCLE.BIN/
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+*.csr
+
+# Lock files (keep if team uses same version)
+# yarn.lock
+# package-lock.json
+
+# Expo development
+.expo-shared/
+.env.*.example
+
+# Supabase/Firebase local emulator
+.supabase/
+
+# VS Code workspace settings
+.vscode/launch.json
+.vscode/tasks.json
+
+# Metro bundler cache
+.metro-health-check-result
+metro.config.js.bak
+
+# Generated files
+*.generated.ts
+*.generated.js
+
+# Project specific
+debug.log
+release.log
+*.trace
